@@ -1,4 +1,4 @@
--- Run after zahav_group.sql (phpMyAdmin > Import). Adds the tables the admin dashboard manages.
+-- Run after 001_initial_schema.sql (phpMyAdmin > Import). Adds the tables the admin dashboard manages.
 USE zahav_group;
 CREATE TABLE IF NOT EXISTS product_categories(id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,name VARCHAR(120) UNIQUE NOT NULL) ENGINE=InnoDB;
 CREATE TABLE IF NOT EXISTS products(id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,category_id BIGINT UNSIGNED NULL,name VARCHAR(160) NOT NULL,slug VARCHAR(190) UNIQUE NOT NULL,summary VARCHAR(300),description TEXT,specifications TEXT,price DECIMAL(12,2) NULL,is_published TINYINT NOT NULL DEFAULT 0,created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,FOREIGN KEY(category_id) REFERENCES product_categories(id) ON DELETE SET NULL,INDEX(is_published)) ENGINE=InnoDB;

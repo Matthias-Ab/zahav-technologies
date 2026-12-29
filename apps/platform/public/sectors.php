@@ -1,4 +1,4 @@
-<?php require __DIR__.'/../bootstrap/app.php';$title='Divisions';$divs=require __DIR__.'/../app/Core/divisions.php';require __DIR__.'/../app/Views/header.php';?>
+<?php require __DIR__.'/../bootstrap/app.php';$title='Divisions';$divs=require __DIR__.'/../app/Config/divisions.php';require __DIR__.'/../app/Views/header.php';?>
 <section class="pagehead"><div class="container"><p class="eyebrow line">Our Divisions</p><h1>Six companies. Every solution.</h1><p>Six connected divisions working as one team.</p></div></section>
 <section class="dark-sec" style="padding:80px 0">
   <div class="container"><div class="div-grid">

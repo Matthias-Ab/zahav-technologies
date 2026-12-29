@@ -1,4 +1,4 @@
-<?php require __DIR__.'/../bootstrap/app.php';$title='Ancient Roots. Future Technology.';$home=true;$divs=require __DIR__.'/../app/Core/divisions.php';
+<?php require __DIR__.'/../bootstrap/app.php';$title='Ancient Roots. Future Technology.';$home=true;$divs=require __DIR__.'/../app/Config/divisions.php';
 require __DIR__.'/../app/Views/header.php';?>
 
 <section class="hero">

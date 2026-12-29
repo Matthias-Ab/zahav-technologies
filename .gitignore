@@ -1,1 +1,25 @@
+# Deployment
 .vercel
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# User-generated content (never commit customer files)
+apps/platform/public/uploads/*
+!apps/platform/public/uploads/.htaccess
+apps/platform/storage/*
+!apps/platform/storage/.htaccess
+
+# Dependencies and logs
+node_modules/
+vendor/
+!apps/platform/public/**/vendor/
+*.log
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
