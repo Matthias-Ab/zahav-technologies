@@ -13,7 +13,7 @@ function update(){const n=+slider.value;if(n<=30)pumpOn=true;else if(n>=90)pumpO
 const z=n<=30?'LOW':n>=90?'HIGH':'NORMAL';
 document.getElementById('pct').textContent=n+'%';document.getElementById('zone').textContent='LEVEL: '+z;
 document.getElementById('pumpstatus').textContent=pumpOn?'ON (DEMO)':'OFF (DEMO)';document.getElementById('light').classList.toggle('on',pumpOn);
-document.dispatchEvent(new CustomEvent('yeha-level',{detail:{n,pumpOn}}))}
+document.dispatchEvent(new CustomEvent('zahav-level',{detail:{n,pumpOn}}))}
 slider.addEventListener('input',update);
-document.getElementById('reset').addEventListener('click',()=>{slider.value=65;pumpOn=false;update();choose('tank');document.dispatchEvent(new Event('yeha-reset'))});
+document.getElementById('reset').addEventListener('click',()=>{slider.value=65;pumpOn=false;update();choose('tank');document.dispatchEvent(new Event('zahav-reset'))});
 choose('tank');update();

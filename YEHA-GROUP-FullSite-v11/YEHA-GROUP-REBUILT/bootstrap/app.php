@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 require_once __DIR__.'/../app/Config/app.php';
-if(session_status()!==PHP_SESSION_ACTIVE){session_name('YEHA_SESSION');session_start();}
+if(session_status()!==PHP_SESSION_ACTIVE){session_name('ZAHAV_SESSION');session_start();}
 require_once __DIR__.'/../app/Core/Database.php';
 require_once __DIR__.'/../app/Core/helpers.php';
 require_once __DIR__.'/../app/Core/Auth.php';

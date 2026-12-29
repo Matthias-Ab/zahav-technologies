@@ -116,6 +116,11 @@ footer .brand-text{color:#fff}
 .grid .card:nth-child(3n+2){transition-delay:.12s}.grid .card:nth-child(3n){transition-delay:.24s}
 
 /* RESPONSIVE */
+.hero-logo img{max-width:440px;-webkit-mask-image:radial-gradient(circle,#000 58%,transparent 74%);mask-image:radial-gradient(circle,#000 58%,transparent 74%)}
+.hero-word{text-align:center;margin-top:-8px}
+.hero-word b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(44px,6vw,78px);letter-spacing:.16em;color:var(--navy);line-height:1;padding-left:.16em}
+.hero-word small{display:block;font-family:var(--sans);font-size:13px;letter-spacing:.6em;text-transform:uppercase;color:var(--navy);margin-top:12px;padding-left:.6em}
+.hero-word small::before,.hero-word small::after{content:"";display:inline-block;width:44px;height:1px;background:var(--gold);vertical-align:middle;margin:0 16px}
 @media(max-width:1000px){
   .grid{grid-template-columns:repeat(2,1fr)}
   .pillars{grid-template-columns:repeat(2,1fr)}

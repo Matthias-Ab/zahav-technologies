@@ -1,5 +1,5 @@
-# YEHA GROUP — Combined XAMPP Project
-Extract to `C:\xampp\htdocs\YEHA-GROUP`. Start Apache/MySQL, import `database/yeha_group.sql` in phpMyAdmin, check `app/Config/database.php`, then visit `http://localhost/YEHA-GROUP/public/`.
+# ZAHAV GROUP — Combined XAMPP Project
+Extract to `C:\xampp\htdocs\ZAHAV-GROUP`. Start Apache/MySQL, import `database/zahav_group.sql` in phpMyAdmin, check `app/Config/database.php`, then visit `http://localhost/ZAHAV-GROUP/public/`.
 
 Create the first admin at `/public/setup_admin.php`, then DELETE that file immediately.
 
@@ -8,7 +8,7 @@ Includes corporate pages, six sectors, service catalogue, customer registration/
 This is a development foundation, not a fully production-ready platform. Real Telebirr/CBE Birr/Amole payment APIs, payout processing, live GPS workflows, advanced CRUD screens, messaging delivery, file verification, production security testing and deployment still require implementation and provider credentials. No live payments are enabled. Uses native PHP 8+, MySQL, HTML, CSS and vanilla JS; Bootstrap 5 is a supporting CSS library.
 
 ## Admin dashboard (v2)
-Import `database/002_admin_products.sql` after `yeha_group.sql`. Admin pages: `/public/admin/` (live statistics + activity log), `products.php` (create/edit/delete, validation, CSRF, audit log), `messages.php` (status updates). Not yet run against a live PHP/MySQL server by the author: test in XAMPP first.
+Import `database/002_admin_products.sql` after `zahav_group.sql`. Admin pages: `/public/admin/` (live statistics + activity log), `products.php` (create/edit/delete, validation, CSRF, audit log), `messages.php` (status updates). Not yet run against a live PHP/MySQL server by the author: test in XAMPP first.
 
 ## v4
 Import `database/003_blog_images.sql`. Adds: admin quotations/blog pages, product image upload (JPG/PNG/WebP, 2 MB, random names, PHP blocked in uploads/), public blog and solutions pages, printable datasheet (`datasheet.php`), sitemap.php, robots.txt, theme toggle, quotation rate limit. Untested against a live server.

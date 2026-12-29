@@ -5,4 +5,4 @@ $items=$adm
   :['Service requests'=>'admin/requests.php','Quotations'=>'admin/quotations.php','Messages'=>'admin/messages.php'];
 $items['My profile']='profile.php';$items['View site']='index.php';
 $cur=basename($_SERVER['SCRIPT_NAME']??'');
-?><aside class="side"><h4>YEHA <?=$adm?'Admin':'Staff'?></h4><?php foreach($items as $n=>$p):?><a href="<?=e(url($p))?>" <?=basename($p)===$cur&&strpos($p,'admin/')===0?'class="active"':''?>><?=e($n)?></a><?php endforeach;?><a href="<?=e(url('logout.php'))?>">Logout</a></aside>
+?><aside class="side"><h4>ZAHAV <?=$adm?'Admin':'Staff'?></h4><?php foreach($items as $n=>$p):?><a href="<?=e(url($p))?>" <?=basename($p)===$cur&&strpos($p,'admin/')===0?'class="active"':''?>><?=e($n)?></a><?php endforeach;?><a href="<?=e(url('logout.php'))?>">Logout</a></aside>

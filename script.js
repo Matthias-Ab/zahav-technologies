@@ -25,7 +25,7 @@ document.getElementById('yr').textContent = new Date().getFullYear();
 document.getElementById('form').addEventListener('submit', e => {
   e.preventDefault();
   const f = new FormData(e.target);
-  const subject = encodeURIComponent(`Enquiry — Yeha ${f.get('division')}`);
+  const subject = encodeURIComponent(`Enquiry — Zahav ${f.get('division')}`);
   const body = encodeURIComponent(`Name: ${f.get('name')}\nEmail: ${f.get('email')}\n\n${f.get('message')}`);
-  location.href = `mailto:info@yehatech.com?subject=${subject}&body=${body}`;
+  location.href = `mailto:info@zahavtech.com?subject=${subject}&body=${body}`;
 });

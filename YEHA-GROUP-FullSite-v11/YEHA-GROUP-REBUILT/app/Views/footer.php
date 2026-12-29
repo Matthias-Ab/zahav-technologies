@@ -3,7 +3,7 @@
   <div class="container">
     <div class="foot-top">
       <div class="foot-brand">
-        <div class="brand"><span class="brand-mark" style="background-image:url('<?=e(url('assets/img/logo.jpg'))?>')"></span><span class="brand-text">YEHA<small>Technologies</small></span></div>
+        <div class="brand"><span class="brand-mark" style="background-image:url('<?=e(url('assets/img/logo.jpg'))?>')"></span><span class="brand-text">ZAHAV<small>Technologies</small></span></div>
         <p class="tag">Ancient Roots. Future Technology.</p>
         <?php if(setting('email')||setting('phone')||setting('whatsapp')):?>
         <p class="contact-line"><?=e(setting('phone'))?> <?=e(setting('email'))?> <?php if(setting('whatsapp')):?><a href="https://wa.me/<?=e(preg_replace('/\D/','',setting('whatsapp')))?>" target="_blank" rel="noopener">WhatsApp</a><?php endif;?></p>
@@ -16,7 +16,7 @@
         <?php else:?><a href="<?=e(url('login.php'))?>">Login</a><a href="<?=e(url('register.php'))?>">Register</a><a href="<?=e(url('technician_apply.php'))?>">Join as technician</a><?php endif;?>
       </div>
     </div>
-    <div class="foot-bottom">© <?=date('Y')?> <?=e(setting('company_name','YEHA Technologies'))?>. All rights reserved. <span>Technologies · Construction · Trading · Networks · Energy · Digital</span></div>
+    <div class="foot-bottom">© <?=date('Y')?> <?=e(setting('company_name','ZAHAV Technologies'))?>. All rights reserved. <span>Technologies · Construction · Trading · Networks · Energy · Digital</span></div>
   </div>
 </footer>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

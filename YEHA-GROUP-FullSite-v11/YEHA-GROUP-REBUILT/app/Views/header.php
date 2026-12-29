@@ -7,8 +7,8 @@ $more=['Blog'=>'blog.php','Partners'=>'partners.php','Careers'=>'careers.php'];
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title><?=e($title)?> | YEHA Technologies</title>
-<meta name="description" content="YEHA Technologies: electronics, construction, trading, networks, energy and digital solutions. Ancient Roots. Future Technology.">
+<title><?=e($title)?> | ZAHAV Technologies</title>
+<meta name="description" content="ZAHAV Technologies: electronics, construction, trading, networks, energy and digital solutions. Ancient Roots. Future Technology.">
 <link rel="icon" href="<?=e(url('assets/img/logo.jpg'))?>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,9 +18,9 @@ $more=['Blog'=>'blog.php','Partners'=>'partners.php','Careers'=>'careers.php'];
 </head>
 <body class="<?=$home?'is-home':''?>">
 <header class="nav <?=$home?'':'solid'?>" id="nav">
-  <a href="<?=e(url())?>" class="brand" aria-label="YEHA Technologies">
+  <a href="<?=e(url())?>" class="brand" aria-label="ZAHAV Technologies">
     <span class="brand-mark" style="background-image:url('<?=e(url('assets/img/logo.jpg'))?>')"></span>
-    <span class="brand-text">YEHA<small>Technologies</small></span>
+    <span class="brand-text">ZAHAV<small>Technologies</small></span>
   </a>
   <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
   <nav class="links" id="links">

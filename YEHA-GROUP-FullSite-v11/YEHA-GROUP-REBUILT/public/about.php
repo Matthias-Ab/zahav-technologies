@@ -1,5 +1,5 @@
 <?php require __DIR__.'/../bootstrap/app.php';$title='About';require __DIR__.'/../app/Views/header.php';?>
-<section class="pagehead"><div class="container"><p class="eyebrow line">Who We Are</p><h1>About Yeha Technologies</h1><p>A multi-sector group focused on practical solutions and dependable service.</p></div></section>
+<section class="pagehead"><div class="container"><p class="eyebrow line">Who We Are</p><h1>About Zahav Technologies</h1><p>A multi-sector group focused on practical solutions and dependable service.</p></div></section>
 <section class="about-block">
   <div class="container two">
     <div class="reveal"><p class="eyebrow line">Vision &amp; Mission</p><h2>Strength, vision and heritage in every project.</h2></div>

@@ -172,6 +172,11 @@ img.rounded{border-radius:0!important;border:1px solid var(--line)}
 .reveal.in{opacity:1;transform:none}
 .div-grid .dcard:nth-child(3n+2){transition-delay:.12s}.div-grid .dcard:nth-child(3n){transition-delay:.24s}
 
+.hero-logo img{max-width:440px;-webkit-mask-image:radial-gradient(circle,#000 58%,transparent 74%);mask-image:radial-gradient(circle,#000 58%,transparent 74%)}
+.hero-word{text-align:center;margin-top:-8px}
+.hero-word b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(44px,6vw,78px);letter-spacing:.16em;color:var(--navy);line-height:1;padding-left:.16em}
+.hero-word small{display:block;font-family:var(--sans);font-size:13px;letter-spacing:.6em;text-transform:uppercase;color:var(--navy);margin-top:12px;padding-left:.6em}
+.hero-word small::before,.hero-word small::after{content:"";display:inline-block;width:44px;height:1px;background:var(--gold);vertical-align:middle;margin:0 16px}
 @media(max-width:1000px){
   .div-grid{grid-template-columns:repeat(2,1fr)}.pillars{grid-template-columns:repeat(2,1fr)}
   .two{grid-template-columns:1fr;gap:32px}.foot-top{grid-template-columns:1fr 1fr}

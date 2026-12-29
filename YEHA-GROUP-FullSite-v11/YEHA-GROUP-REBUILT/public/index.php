@@ -5,13 +5,13 @@ require __DIR__.'/../app/Views/header.php';?>
   <div class="reveal">
     <p class="eyebrow line">Est. on Ancient Roots</p>
     <h1>Ancient Roots.<br><em>Future Technology.</em></h1>
-    <p>Six specialist divisions. One standard of excellence. From the circuit board to the skyline, Yeha builds, connects and powers what comes next.</p>
+    <p>Six specialist divisions. One standard of excellence. From the circuit board to the skyline, Zahav builds, connects and powers what comes next.</p>
     <div class="hero-actions">
       <a href="<?=e(url('sectors.php'))?>" class="btn btn-lg gold">Explore Our Divisions</a>
       <a href="<?=e(url('contact.php'))?>" class="btn btn-lg btn-ghost">Request a Consultation</a>
     </div>
   </div>
-  <div class="hero-logo reveal"><img src="<?=e(url('assets/img/logo.jpg'))?>" alt="Yeha Technologies logo — a gold and navy lion"></div>
+  <div class="hero-logo reveal"><img src="<?=e(url('assets/img/logo-mark.jpg'))?>" alt="Zahav Technologies — a gold and navy lion"><div class="hero-word"><b>ZAHAV</b><small>Technologies</small></div></div>
   <a href="#about" class="scroll-cue" aria-label="Scroll down"><span></span></a>
 </section>
 
@@ -26,7 +26,7 @@ require __DIR__.'/../app/Views/header.php';?>
   <div class="container two">
     <div class="reveal"><p class="eyebrow line">Who We Are</p><h2>A house of enterprises, built on a single promise.</h2></div>
     <div class="reveal">
-      <p>Yeha Technologies unites engineering, construction, commerce, connectivity, energy and software under one roof. The lion on our crest stands for strength, vision and heritage — the same qualities we bring to every project, large or small.</p>
+      <p>Zahav Technologies unites engineering, construction, commerce, connectivity, energy and software under one roof. The lion on our crest stands for strength, vision and heritage — the same qualities we bring to every project, large or small.</p>
       <p>Browse our services, request an appointment, ask for a quotation and follow your work from one account.</p>
       <a href="<?=e(url('services.php'))?>" class="btn gold">Browse Technical Services</a>
     </div>
@@ -62,7 +62,7 @@ require __DIR__.'/../app/Views/header.php';?>
 
 <section class="dark-sec" style="border-top:1px solid rgba(200,160,74,.25)">
   <div class="container">
-    <div class="section-head reveal"><p class="eyebrow line">Why Yeha</p><h2>Strength. Vision. Precision.</h2></div>
+    <div class="section-head reveal"><p class="eyebrow line">Why Zahav</p><h2>Strength. Vision. Precision.</h2></div>
     <div class="pillars">
       <div class="reveal"><h4>One Partner</h4><p>Electrical, network, security, energy and software work coordinated by a single accountable team.</p></div>
       <div class="reveal"><h4>Engineered Quality</h4><p>Careful design, certified materials and clean workmanship, from prototype to handover.</p></div>

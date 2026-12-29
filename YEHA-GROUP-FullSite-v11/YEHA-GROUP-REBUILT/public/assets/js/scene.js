@@ -1,7 +1,7 @@
 (function(){
-var box=document.getElementById('stage');if(!box||!window.yehaThree)return;
+var box=document.getElementById('stage');if(!box||!window.zahavThree)return;
 function fail(){var n=document.getElementById('nogl');if(n)n.hidden=false}
-yehaThree(init,fail);
+zahavThree(init,fail);
 function init(){
 var r;try{r=new THREE.WebGLRenderer({antialias:true,alpha:true})}catch(e){return fail()}
 var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -57,8 +57,8 @@ function tip(e){if(!hov){tp.style.display='none';return}var b=box.getBoundingCli
 // state + page events
 var sl=document.getElementById('level'),autoSim=!sl,lvl=sl?+sl.value/100:.5,tl=lvl,pumpOn=lvl<=.3,ex=0,exT=0,t0=0;
 var homes={c:enc.position.clone(),p:pcb.position.clone(),u:pump.position.clone()};
-document.addEventListener('yeha-level',function(e){tl=e.detail.n/100;pumpOn=e.detail.pumpOn});
-document.addEventListener('yeha-reset',function(){exT=0;G.th=.69;G.ph=1.31;G.rad=8.1;tgt.set(0,1.4,0)});
+document.addEventListener('zahav-level',function(e){tl=e.detail.n/100;pumpOn=e.detail.pumpOn});
+document.addEventListener('zahav-reset',function(){exT=0;G.th=.69;G.ph=1.31;G.rad=8.1;tgt.set(0,1.4,0)});
 var eb=document.getElementById('explode');if(eb)eb.addEventListener('click',function(){exT=exT?0:1;eb.setAttribute('aria-pressed',String(!!exT))});
 var _c=window.choose;window.choose=function(k){sel=k;if(_c)_c(k)};
 function txt(id,v){var el=document.getElementById(id);if(el)el.textContent=v}

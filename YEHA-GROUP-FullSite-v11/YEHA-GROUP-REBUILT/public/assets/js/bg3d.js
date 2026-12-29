@@ -1,6 +1,6 @@
 (function(){var nav=navigator,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(rm||(nav.connection&&nav.connection.saveData)||(nav.hardwareConcurrency||4)<3||!window.yehaThree)return;
-yehaThree(function(){var r;try{r=new THREE.WebGLRenderer({antialias:false,alpha:true})}catch(e){return}
+if(rm||(nav.connection&&nav.connection.saveData)||(nav.hardwareConcurrency||4)<3||!window.zahavThree)return;
+zahavThree(function(){var r;try{r=new THREE.WebGLRenderer({antialias:false,alpha:true})}catch(e){return}
 var cv=r.domElement;cv.setAttribute('aria-hidden','true');cv.style.cssText='position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.22';document.body.prepend(cv);
 r.setPixelRatio(1);var sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(55,1,.1,100);cam.position.z=9;var g=new THREE.Group();sc.add(g);
 var col=new THREE.Color(0x4da3ff),lm=new THREE.LineBasicMaterial({color:col,transparent:true,opacity:.5}),pm=new THREE.PointsMaterial({color:col,size:.07});
